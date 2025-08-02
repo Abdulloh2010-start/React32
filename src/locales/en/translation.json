@@ -1,0 +1,11 @@
+{
+  "logo": "LOGO",
+  "home": "Home",
+  "about": "About us",
+  "projects": "Projects",
+  "headerTitle": "Work that we produce for our clients",
+  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  "buttonText": "Discover more",
+  "lightMode": "Light",
+  "darkMode": "Dark"
+}

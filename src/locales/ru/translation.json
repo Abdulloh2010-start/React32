@@ -1,0 +1,11 @@
+{
+  "logo": "LOGO",
+  "home": "Главная",
+  "about": "О нас",
+  "projects": "Проекты",
+  "headerTitle": "Работа, которую мы выполняем для наших клиентов",
+  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  "buttonText": "Узнать больше",
+  "lightMode": "Светлая",
+  "darkMode": "Темная"
+}
